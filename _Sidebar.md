@@ -16,6 +16,8 @@
 - [[Verda City|Verda-City]]
 - [[Porto Luma|Porto-Luma]]
 - [[Roka]]
+- [[Espera]]
+- [[Suda Haveno|Suda-Haveno]]
 
 **Geography**
 

@@ -32,3 +32,6 @@ Esperanto appears throughout the world on road signs, businesses, public buildin
 > Welcome to Verda.
 
 - [[History of Verda|History-of-Verda]]
+
+- [[Espera]]
+- [[Suda Haveno|Suda-Haveno]]

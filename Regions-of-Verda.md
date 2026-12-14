@@ -88,3 +88,8 @@ Ferarbaro is associated with:
 Roka is the industrial center of the region.
 
 Sovaĝejo is its rough rural heart.
+
+## Related settlements
+
+- [[Espera]]
+- [[Suda Haveno|Suda-Haveno]]
