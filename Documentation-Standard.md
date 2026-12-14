@@ -68,4 +68,3 @@ Preserve working systems.
 Commit verified checkpoints.
 Document what actually exists.
 
-This is GRINDcoding.
