@@ -42,3 +42,5 @@
 - [[Map Format and Loading|Map-Format-and-Loading]]
 - [[Creative Builder|Creative-Builder]]
 - [[Asset Pipeline|Asset-Pipeline]]
+- [[NPC and Character Simulation|NPC-and-Character-Simulation]]
+- [[Population Simulation|Population-Simulation]]
