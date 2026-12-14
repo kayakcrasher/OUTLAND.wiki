@@ -55,3 +55,5 @@ The capital and flagship city of the Verdans is [[Verda City]].
 Verda is divided into five major regions.
 
 See [[Regions of Verda]].
+
+- [[History of Verda|History-of-Verda]]

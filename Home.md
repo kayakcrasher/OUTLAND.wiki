@@ -30,3 +30,5 @@ Esperanto appears throughout the world on road signs, businesses, public buildin
 > **Bonvenon al Verda.**
 >
 > Welcome to Verda.
+
+- [[History of Verda|History-of-Verda]]
