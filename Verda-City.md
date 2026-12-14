@@ -43,3 +43,5 @@ It is modern without abandoning its neighborhood culture.
 People from across Verda come to the capital for work, government, education, business, sports, and family.
 
 Even Verdans who complain about the capital still consider it theirs.
+
+- [[La Verda Basballigo|La-Verda-Basballigo]]

@@ -47,3 +47,5 @@ encyclopedia of Verda.
 - [[Game Modes|Game-Modes]]
 - [[Campaign Architecture|Campaign-Architecture]]
 - [[Documentation Standard|Documentation-Standard]]
+
+- [[Baseball Simulation|Baseball-Simulation]]

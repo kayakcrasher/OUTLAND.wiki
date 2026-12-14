@@ -35,3 +35,5 @@ Esperanto appears throughout the world on road signs, businesses, public buildin
 
 - [[Espera]]
 - [[Suda Haveno|Suda-Haveno]]
+
+- [[La Verda Basballigo|La-Verda-Basballigo]]

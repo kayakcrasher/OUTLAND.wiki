@@ -41,3 +41,5 @@ Cargo leaving the harbour travels across Verda through the island's road and fre
 Porto Luma is more outward-facing than most of Verda, but it remains strongly Verdan.
 
 For many returning Verdans, it is the first place they see when coming home.
+
+- [[La Verda Basballigo|La-Verda-Basballigo]]

@@ -32,6 +32,9 @@
 
 ---
 
+**Sports**
+- [[La Verda Basballigo|La-Verda-Basballigo]]
+
 ### OUTLAND Development
 
 - [[Development]]
@@ -54,3 +57,4 @@
 - [[Documentation Standard|Documentation-Standard]]
 
 - [[History of Verda|History-of-Verda]]
+- [[Baseball Simulation|Baseball-Simulation]]

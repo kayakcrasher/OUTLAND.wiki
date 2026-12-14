@@ -66,3 +66,5 @@ Verda City to the south.
 - [[Republic of Verda|Verda]]
 - [[Verdan Culture|Verdan-Culture]]
 - [[Verda City|Verda-City]]
+
+- [[La Verda Basballigo|La-Verda-Basballigo]]

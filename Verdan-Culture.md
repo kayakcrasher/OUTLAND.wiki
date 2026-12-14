@@ -119,3 +119,5 @@ It appears throughout the country on:
 - town signs
 
 In OUTLAND, most player interface elements remain in English for accessibility while the world itself speaks Esperanto.
+
+- [[La Verda Basballigo|La-Verda-Basballigo]]

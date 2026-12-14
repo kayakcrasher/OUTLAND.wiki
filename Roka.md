@@ -49,3 +49,5 @@ A local saying summarizes the relationship:
 > **Roka faras ĝin. Sovaĝejo tenas ĝin viva.**
 
 > Roka makes it. Sovaĝejo keeps it alive.
+
+- [[La Verda Basballigo|La-Verda-Basballigo]]
