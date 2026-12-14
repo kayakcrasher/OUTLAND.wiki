@@ -12,7 +12,7 @@ The same island supports multiple styles of play while remaining recognizably Ve
 - [[Verda City]]
 - [[Regions of Verda]]
 - [[Campaign]]
-- [[Sovaĝejo]]
+- [[Sovaĝejo|Sovagejo]]
 
 ## The World
 

@@ -46,7 +46,7 @@ Extended relatives often live near one another and help with:
 
 Large families are especially common in strongly religious rural communities.
 
-In [[Sovaĝejo]], a popular saying is:
+In [[Sovaĝejo|Sovagejo]], a popular saying is:
 
 > **Domo estas feliĉa nur kiam infanoj krias.**
 

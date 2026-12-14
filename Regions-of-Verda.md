@@ -73,7 +73,7 @@ The landscape includes:
 
 **Ferarbaro** means **Iron Forest**.
 
-It is the rough western region containing Roka and [[Sovaĝejo]].
+It is the rough western region containing Roka and [[Sovaĝejo|Sovagejo]].
 
 Ferarbaro is associated with:
 

@@ -2,7 +2,7 @@
 
 **Roka** is Verda's major western industrial city.
 
-It lies in [[Regions of Verda|Ferarbaro]], between the capital and the rough country of [[Sovaĝejo]].
+It lies in [[Regions of Verda|Ferarbaro]], between the capital and the rough country of [[Sovaĝejo|Sovagejo]].
 
 Its name means **rocky**.
 
