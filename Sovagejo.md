@@ -75,3 +75,9 @@ If something breaks, someone nearby probably knows how to fix it.
 Sovaĝejo does not try to look polished.
 
 It tries to keep working.
+
+## Related settlements and geography
+
+- [[Sovaĝa Monto|Sovaga-Monto]]
+- [[Supra Sovaĝejo|Supra-Sovagejo]]
+- [[Fajrejo]]

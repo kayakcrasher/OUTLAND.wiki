@@ -20,6 +20,9 @@
 **Geography**
 
 - [[Sovaĝejo|Sovagejo]]
+- [[Sovaĝa Monto|Sovaga-Monto]]
+- [[Supra Sovaĝejo|Supra-Sovagejo]]
+- [[Fajrejo]]
 
 **Society and Culture**
 
