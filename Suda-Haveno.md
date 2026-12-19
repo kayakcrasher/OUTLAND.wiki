@@ -7,6 +7,48 @@ of Marĉfluo.
 Its name means "South Harbour"
 in Esperanto.
 
+## History
+
+Suda Haveno developed during Verda's founding
+era as a settlement of Anglo and Slavic
+fishing families.
+
+During La Malfacilaj Jaroj, the southern
+fishing communities helped sustain Verda
+through shortages of imported food.
+
+Local associations of fishermen, boatmen
+and families provided mutual assistance.
+
+These associations formed the historical
+roots of Marĉaj Ranoj.
+
+Throughout La Plumbaj Jaroj, ordinary
+southern families maintained their maritime
+traditions despite increasing gang conflict.
+
+## Architectural heritage
+
+Suda Haveno is characterised by colourful
+terraced buildings reflecting its Anglo
+maritime heritage.
+
+Family businesses and residential buildings
+form the traditional streetscape.
+
+The town's Orthodox traditions reflect
+its Slavic cultural inheritance.
+
+## Lighthouse
+
+The southern lighthouse serves fishermen
+and other vessels navigating the coast.
+
+Its maintenance belongs to Verda's
+tradition of family lighthouse keeping.
+
+See [[La Lumturistoj|La-Lumturistoj]].
+
 ## Geography
 
 Suda Haveno lies within the southern
@@ -34,6 +76,20 @@ central square.
 The town contains apartment buildings,
 commercial establishments and
 public parking facilities.
+
+## Harbour district
+
+Haveno de Suda lies below the original
+town, connected by a descending road.
+
+The waterfront includes Kajo de Suda,
+the colourful terraces of Kajstrato,
+a covered fish market, a harbour pub
+and fishing vessels.
+
+Suda Lumturo stands on the breakwater.
+
+See [[Haveno de Suda|Haveno-de-Suda]].
 
 ## Government
 

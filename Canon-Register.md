@@ -19,6 +19,65 @@ of the Republic of Verda.
 - Its inhabitants developed a distinct
   national identity and independent society.
 
+## Established Brotherhood History
+
+- The Hard Years followed Verda's abandonment.
+- The five brotherhoods originated in regional
+  civic, community and workers' organizations.
+- Scarcity contributed to their transformation
+  into criminal organizations.
+- La Verda Mano has ancestral connections
+  to the early international Esperanto movement.
+- Its founding loyalties included the national
+  mission, language, people, city and homeland.
+- A bloody gang war claimed a Mano leader
+  and accelerated its criminal transformation.
+- The Years of Lead saw escalating gang conflict.
+- Dario and Marko Forta were born during this era.
+- Marko's father was a Mano.
+- Marko was ten when his father was murdered
+  and his mother nearly killed.
+- Marko vowed to crush the gangs.
+- OUTLAND begins near the end of the Years of Lead.
+
+## Campaign Outcomes
+
+Reconciliation between Dario and Marko,
+including the transformation of La Verda
+Mano into a cultural society, is a possible
+campaign outcome rather than fixed history.
+
+## Unresolved Brotherhood History
+
+- Exact historical dates.
+- Individual brotherhood founding histories.
+- Identity of the fallen Mano leader.
+- La Mano's sworn enemy.
+- Identity of Marko's father's killers.
+- Detailed character genealogies.
+
+## Established Culture
+
+- **Armo**, a cute armadillo carrying an
+  AK and a Verdan flag, is the mascot of
+  Armilejo, Verda's national gun shop
+  chain. See [[Armo]].
+
+## Established Southern History
+
+- Suda Haveno developed as a fishing settlement
+  during Verda's founding era.
+- Southern fishing communities helped sustain
+  Verda during the Hard Years.
+- Marĉaj Ranoj originated in associations of
+  fishing families and southern communities.
+- Lighthouse construction and maintenance
+  developed from practical maritime needs.
+- Local lighthouse families received government
+  pay for their services.
+- Lighthouse keeping often passed between
+  generations.
+
 ## Unresolved History
 
 The following details remain undefined:
@@ -63,3 +122,48 @@ and geographical relationships.
 - [[Republic of Verda|Verda]]
 - [[Verdan Culture|Verdan-Culture]]
 - [[Documentation Standard|Documentation-Standard]]
+
+## La Vojo de Totaleco
+
+The Path of Totality establishes the central
+narrative conflict of OUTLAND.
+
+- The Five Brotherhoods seek criminal supremacy.
+- The state seeks to dismantle organized crime.
+- Major public expansions of the state prison
+  precede the campaign outcomes.
+- Police and gangster victories transform Verda.
+- Only La Verda Mano may survive institutionally
+  as a legitimate cultural society.
+- La Mano's fracture follows the police victory.
+- Conditional pardons require abandonment of
+  criminal activity.
+- Campaign endings remain conditional futures.
+- Civilian careers remain independent of the
+  central conflict.
+
+Territorial thresholds and detailed campaign
+mechanics remain unresolved.
+
+See [[La Vojo de Totaleco]].
+
+## Established Urban and Political History
+
+- Rural poverty drove migration into
+  cities throughout Verda.
+- Rural migrants helped build Verda's
+  urban working-class communities.
+- Rapid urban growth contributed to
+  the conditions of the Years of Lead.
+- International abandonment left Verda
+  without a clear national direction.
+- Weak government and declining state
+  authority contributed to the conflict.
+- Montaj Lupoj emerged among rural
+  migrants and Espera-born residents.
+- Espera became the Wolves' principal
+  economic interest and urban stronghold.
+- Mountain culture is not synonymous
+  with membership in Montaj Lupoj.
+
+See [[Montaj Lupoj|Montaj-Lupoj]].
