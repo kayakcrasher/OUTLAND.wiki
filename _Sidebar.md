@@ -22,6 +22,7 @@
   - [[Haveno de Suda|Haveno-de-Suda]]
   - [[Kajstrato]]
   - [[Suda Lumturo|Suda-Lumturo]]
+  - [[Akvario de Suda Haveno|Akvario-de-Suda-Haveno]]
 
 **Geography**
 
@@ -30,8 +31,20 @@
 - [[Supra Sovaĝejo|Supra-Sovagejo]]
 - [[Borda Vojo|Borda-Vojo]]
 - [[Fajrejo]]
+- [[La Ringo|La-Ringo]]
 
 **National History and Brotherhoods**
+
+- [[Economic History of Verda|Economic-History-of-Verda]]
+
+- [[The Abandonment|The-Abandonment]]
+- [[Arthur Whitmore|Arthur-Whitmore]]
+- [[Viktor Sokolov|Viktor-Sokolov]]
+
+- [[Timeline of Verda|Timeline-of-Verda]]
+
+- [[The Founding Experiment|La-Eksperimento]]
+- [[La Ringa|La-Ringa]]
 
 - [[Canon Register|Canon-Register]]
 - [[La Malfacilaj Jaroj|La-Malfacilaj-Jaroj]]
@@ -49,6 +62,7 @@
 - [[Verdan Culture|Verdan-Culture]]
 - [[La Lumturistoj|La-Lumturistoj]]
 - [[Verdan Architecture|Verdan-Architecture]]
+- [[Flag of Verda|Flag-of-Verda]]
 - [[Armo]]
 
 ---
@@ -62,6 +76,11 @@
 - [[La Frateco de Kamionistoj|La-Frateco-de-Kamionistoj]]
 - [[Picolando]]
 - [[Marnafto]]
+- [[Vestaĵejo Verda|Vestajejo-Verda]]
+- [[Armilejo]]
+  - [[Viktoro Verdastelo|Viktoro-Verdastelo]]
+- [[Freŝa|Fresha]]
+- [[La Nacia Busservo|La-Nacia-Busservo]]
 
 **Sports**
 - [[La Verda Basballigo|La-Verda-Basballigo]]

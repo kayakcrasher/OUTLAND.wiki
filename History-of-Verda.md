@@ -15,6 +15,28 @@ language, providing a neutral linguistic
 foundation for settlers from different
 national and cultural backgrounds.
 
+## The classified founding mission
+
+The founding experiment was a
+classified joint undertaking
+intended to synthesize American
+and Soviet systems.
+
+The remote island was selected
+to minimize international attention.
+
+An ambitious programme of
+Soviet-style central planning
+began with the construction
+of La Ringa, the first major
+infrastructure project.
+
+The wider programme remained
+unfinished following abandonment.
+
+See [[The Founding Experiment|La-Eksperimento]]
+and [[La Ringa|La-Ringa]].
+
 ## The founding population
 
 The original population consisted
@@ -41,6 +63,30 @@ its founding powers.
 Its inhabitants remained on the island
 and developed their own society,
 institutions and national identity.
+
+## The transfer of authority
+
+The founding powers withdrew
+and treated Verda as belonging
+to the responsibility of the
+opposing power.
+
+Their contradictory maps placed
+the island on opposite sides.
+
+The appointed administrators,
+Arthur Whitmore and Viktor Sokolov,
+were stranded on Verda.
+
+Both willingly relinquished
+their authority.
+
+A small group of Verdans assumed
+responsibility for the collapsing
+settlement and began rebuilding
+its institutions.
+
+See [[The Abandonment|The-Abandonment]].
 
 ## The emergence of a nation
 
@@ -113,6 +159,23 @@ Political uncertainty, economic hardship
 and rapid urban growth together contributed
 to the Years of Lead.
 
+## Petroleum and international trade
+
+Offshore petroleum development
+began during the founding experiment.
+
+The emerging Verdan government
+nationalized the industry following
+international abandonment.
+
+During the middle period of the
+Hard Years, commercial agreements
+with China established trading
+relations that gradually expanded.
+
+See [[Marnafto]] and
+[[Economic History of Verda|Economic-History-of-Verda]].
+
 ## The Years of Lead
 
 La Plumbaj Jaroj saw escalating conflict
@@ -142,3 +205,5 @@ preserve national sovereignty.
 - [[Verdan Culture|Verdan-Culture]]
 - [[Regions of Verda|Regions-of-Verda]]
 - [[Sovaĝejo|Sovagejo]]
+
+- [[Timeline of Verda|Timeline-of-Verda]]

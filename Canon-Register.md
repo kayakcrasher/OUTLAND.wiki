@@ -62,6 +62,12 @@ campaign outcome rather than fixed history.
   AK and a Verdan flag, is the mascot of
   Armilejo, Verda's national gun shop
   chain. See [[Armo]].
+- The flag of Verda has Cuba's layout in
+  Esperanto green and white. See
+  [[Flag of Verda|Flag-of-Verda]].
+- The Verdan style (Art Deco, made Verdan)
+  is the base for Verda's new buildings.
+  See [[Verdan Architecture|Verdan-Architecture]].
 
 ## Established Southern History
 
@@ -78,11 +84,36 @@ campaign outcome rather than fixed history.
 - Lighthouse keeping often passed between
   generations.
 
+## Established Harbour Lore
+
+Requested and approved by the creator
+(Dec 2026):
+
+- Akvario de Suda Haveno was founded
+  by Stefan Horvat in Suda Haveno's
+  old fish market hall, against the
+  odds, late in La Plumbaj Jaroj.
+- It was backed by Eleanor Ashford,
+  an investor from Verda City.
+- The Horvat family runs it: Stefan,
+  his wife Ana and their daughter Nela.
+- La Granda Forfluo: the night its
+  sea-water valve failed and the fish
+  were flushed into the sea.
+- Domo ĉe la Maro: the house for sale
+  in Suda Haveno, with its garage,
+  Garaĝo ĉe la Maro.
+- Vojo al Lanĉejo: the gravel road
+  down to Lanĉejo Roka.
+
+See [[Akvario de Suda Haveno|Akvario-de-Suda-Haveno]].
+
 ## Unresolved History
 
 The following details remain undefined:
 
-- Exact purpose of the experiment.
+- Detailed objectives and institutional
+  design of the experiment.
 - Date of formal independence.
 - First national government.
 - Original founding population.
@@ -231,3 +262,161 @@ See [[Feraj Hundoj|Feraj-Hundoj]].
 
 See [[Marĉaj Ranoj|Marcaj-Ranoj]].
 
+## Mountain Wolves and regional power
+
+- Montaj Lupoj seeks influence
+  throughout the Sovaĝa mountains.
+- Espera remains its economic
+  and urban stronghold.
+- Mountain culture extends
+  across county boundaries.
+- The Wolves possess a somewhat
+  anarchic political disposition.
+- Their ambitions are regional
+  and economic rather than separatist.
+- Brotherhood alliances remain
+  unresolved.
+
+See [[Montaj Lupoj|Montaj-Lupoj]].
+
+## Established founding mission
+
+- The 1946 founding mission was
+  a classified joint American-Soviet
+  experimental undertaking.
+- Its purpose was a synthesis
+  of the two founding systems.
+- The island was selected for
+  geographical isolation and
+  limited international attention.
+- The mission included ambitious
+  Soviet-style central planning.
+- La Ringa was its first major
+  infrastructure project.
+- The wider development programme
+  remained unfinished following
+  international abandonment.
+- La Ringa remains familiar to
+  Verdans despite its unusual
+  characteristics to outsiders.
+
+The official mission name, precise
+economic arrangements and original
+government structure remain undefined.
+
+See [[The Founding Experiment|La-Eksperimento]]
+and [[La Ringa|La-Ringa]].
+
+- [[Timeline of Verda|Timeline-of-Verda]]
+
+## Founding administration and succession
+
+- Arthur Whitmore was the English
+  administrator appointed by the
+  Western founding powers.
+- Viktor Sokolov was the Russian
+  administrator appointed by the
+  Eastern founding powers.
+- Their administration followed
+  the original mission mandate.
+- Each founding power placed Verda
+  on the opposing side of its maps.
+- Both powers withdrew responsibility.
+- Whitmore and Sokolov were stranded
+  on the island.
+- Both willingly relinquished authority.
+- A small group of Verdans assumed
+  responsibility for the collapsing
+  settlement.
+- The emerging state and regional
+  brotherhoods developed from
+  the same national crisis.
+- The identities of the first local
+  leaders and the constitutional
+  succession remain undefined.
+
+See [[The Abandonment|The-Abandonment]].
+
+## Established petroleum and trade history
+
+- Verda possesses offshore petroleum.
+- Petroleum was discovered and
+  developed during the founding
+  experiment.
+- Petroleum provided employment
+  and income for some Verdans.
+- The emerging Verdan government
+  nationalized the petroleum industry
+  following abandonment.
+- Marnafto is the national
+  petroleum enterprise.
+- Verda established commercial
+  agreements with China during
+  the middle period of the Hard Years.
+- Trade began slowly and
+  gradually expanded.
+
+Exact dates, commercial terms,
+production volumes and industrial
+locations remain undefined.
+
+See [[Marnafto]] and
+[[Economic History of Verda|Economic-History-of-Verda]].
+
+## Established Public Transportation
+
+- Verda's public bus service is nationalized.
+- The service operates under state ownership.
+- Linio 1, Insula Rondo, connects the island's
+  principal settlements.
+- The standard bus fare is five kronoj.
+
+See [[La Nacia Busservo|La-Nacia-Busservo]].
+
+## Established Truckers' Brotherhood Lore
+
+- La Frateco de Kamionistoj remains a
+  legitimate occupational fraternity.
+- It promotes driver solidarity and
+  better compensation.
+- Its culture values toughness,
+  independence and practical business sense.
+- Its members may navigate legal grey areas.
+- It is distinct from the five regional
+  criminal brotherhoods.
+
+See [[La Frateco de Kamionistoj|La-Frateco-de-Kamionistoj]].
+
+## Established Freŝa History
+
+- Freŝa originated as a private,
+  family-founded grocery enterprise.
+- Its founding family willingly
+  accepted nationalization.
+- Freŝa is now a state-owned
+  supermarket chain.
+
+See [[Freŝa|Fresha]].
+
+## Established Armilejo Lore
+
+- Armilejo is a private, family-owned
+  Verdan firearms manufacturer and retailer.
+- Aleksandro Verdastelo founded the enterprise.
+- His son Viktoro inherited the company.
+- Armilejo produces distinctly Verdan firearms.
+- Its products officially serve the Verdan police.
+- The family willingly supports national defence.
+- Armilejo remains privately owned.
+
+See [[Armilejo]] and
+[[Viktoro Verdastelo|Viktoro-Verdastelo]].
+
+## Established Clothing Retail Lore
+
+- Vestaĵejo Verda is a privately
+  owned clothing retailer.
+- Its three-storey department store
+  operates in central Verda City.
+
+See [[Vestaĵejo Verda|Vestajejo-Verda]].
